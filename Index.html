@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Video Generator</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #0f172a;
+      color: white;
+    }
+    input {
+      width: 80%;
+      padding: 10px;
+      margin: 20px;
+      border-radius: 10px;
+      border: none;
+    }
+    button {
+      padding: 10px 20px;
+      border-radius: 10px;
+      border: none;
+      background: #22c55e;
+      color: white;
+      font-size: 16px;
+    }
+    #result {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>🎬 AI Video Generator</h1>
+
+<input id="prompt" placeholder="Describe your video...">
+
+<br>
+
+<button onclick="generateVideo()">Generate Video</button>
+
+<div id="result"></div>
+
+<script>
+function generateVideo() {
+  let prompt = document.getElementById("prompt").value;
+
+  if(prompt === "") {
+    alert("Enter a prompt!");
+    return;
+  }
+
+  document.getElementById("result").innerHTML =
+    "⏳ Generating video for: " + prompt;
+
+  // For now: redirect to AI tool
+  setTimeout(() => {
+    window.open("https://pika.art", "_blank");
+  }, 2000);
+}
+</script>
+
+</body>
+</html>
